@@ -1,11 +1,8 @@
 import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
-// Drop in your Firebase Web App credentials from Firebase Console
-// (Project: mad-web-assignment-4 or a fresh Firebase project),
-// or configure VITE_FIREBASE_* values in a local .env file.
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || "YOUR_API_KEY",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || "AIzaSyBexl5ZWvX1w8fiaLwtwJtJQnr5eJhC5cc",
   authDomain:
     import.meta.env.VITE_FIREBASE_AUTH_DOMAIN ||
     "mad-web-assignment-4.firebaseapp.com",
@@ -15,9 +12,10 @@ const firebaseConfig = {
     import.meta.env.VITE_FIREBASE_STORAGE_BUCKET ||
     "mad-web-assignment-4.firebasestorage.app",
   messagingSenderId:
-    import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID ||
-    "YOUR_MESSAGING_SENDER_ID",
-  appId: import.meta.env.VITE_FIREBASE_APP_ID || "YOUR_APP_ID",
+    import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID || "413106882251",
+  appId:
+    import.meta.env.VITE_FIREBASE_APP_ID ||
+    "1:413106882251:web:598395adceec6091acbd4e",
 };
 
 const isPlaceholder = (value) => !value || value.startsWith("YOUR_");
